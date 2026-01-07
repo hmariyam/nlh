@@ -8,6 +8,3 @@ Le système suit tous les patients, ainsi que le médecin assigné à chaque pat
 - Leen Al Harash
 - Benjamin Melis
 - Mariyam Hanfaoui
-
-## Project status
-Travail en cours.
